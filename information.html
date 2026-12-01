@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Information | Oxford Food Guide</title>
+        <!-- Link Materialize css here -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- add Materialize navbar here -->
+    <nav>
+      <div class="nav-wrapper">
+        <a href="index.html" class="brand-logo">Oxford Food Guide</a>
+        <ul class="right hide-on-med-and-down">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="information.html">Information</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </nav>
+   
+    <h1>Information</h1>
+
+    <h2>Explore Oxford's Food Scene</h2>
+
+    <p>Oxford, Ohio, is home to a variety of restaurants,
+        cafés, bakeries, and bars that offer something for
+        different tastes and occasions. From grabbing coffee
+        and breakfast before class to enjoying dinner with
+        friends, Oxford's food scene has a range of dining
+        experiences to explore. This guide highlights local
+        food spots across several categories to help students,
+        residents, and visitors discover places to eat
+        throughout the community.</p>
+
+<!--Materialize table CSS feature-->
+<h2>Quick Guide to Oxford Restaurants</h2>
+  <table class="striped highlight responsive-table">
+        <thead>
+          <tr>
+              <th>Resturant</th>
+              <th>Type of Food</th>
+              <th>Best For</th>
+          </tr>
+        </thead>
+
+        <tbody>
+         
+          <tr>
+            <td>Paesano's Pasta House</td>
+            <td>Italian</td>
+            <td>Sit-down dining</td>
+          </tr>
+          
+          <tr>
+            <td>Steinkeller</td>
+            <td>German</td>
+            <td>Dinner with friends</td>
+          </tr>
+          
+          <tr>
+            <td>Bagel &amp; Deli</td>
+            <td>Sandwiches</td>
+            <td>Quick meals</td>
+          </tr>
+          
+           <tr>
+            <td>Kofenya</td>
+            <td>Coffee and café</td>
+            <td>Studying</td>
+          </tr>
+    
+          
+        </tbody>
+      </table>
+   
+
+   <!-- Sprint #3: JavaScript Restaurant Recommendation Program -->
+<section>
+    <h2>Find Your Oxford Restaurant</h2>
+    <p>Answer the questions below to discover which Oxford
+       restaurants best match your preferences!</p>
+
+    <!-- Input 1: Food Type -->
+    <label for="foodType">What type of food are you interested in?</label>
+    <select id="foodType">
+        <option value="any">Anything</option>
+        <option value="Italian">Italian</option>
+        <option value="German">German</option>
+        <option value="American">American</option>
+        <option value="Sandwiches">Sandwiches</option>
+        <option value="Coffee">Coffee and café</option>
+        <option value="International">International</option>
+        <option value="Dessert">Dessert</option>
+    </select>
+
+    <!-- Input 2: Budget -->
+    <label for="budget">What's your budget?</label>
+    <select id="budget">
+        <option value="any">Any budget</option>
+        <option value="low">Budget-friendly</option>
+        <option value="moderate">Moderate</option>
+        <option value="high">Higher-end</option>
+    </select>
+
+    <!-- Input 3: Occasion -->
+    <label for="occasion">What's the occasion?</label>
+    <select id="occasion">
+        <option value="any">Anything</option>
+        <option value="studying">Studying or grabbing coffee</option>
+        <option value="quick">A quick meal</option>
+        <option value="friends">Dinner with friends</option>
+        <option value="special">A special occasion</option>
+    </select>
+
+    <!-- Input 4: Dining Preference -->
+    <label for="dining">How would you like to dine?</label>
+    <select id="dining">
+        <option value="any">Either</option>
+        <option value="dinein">Dine-in</option>
+        <option value="takeout">Takeout</option>
+    </select>
+
+    <!-- Button to run JavaScript program -->
+    <button class="btn waves-effect waves-light" id="findRestaurant">
+        Find My Restaurant
+    </button>
+
+    <!-- Program Output -->
+    <h3>Your Restaurant Matches</h3>
+
+    <label for="match1">Best Match</label>
+    <input type="text" id="match1" readonly>
+
+    <label for="match2">Second Best Match</label>
+    <input type="text" id="match2" readonly>
+
+    <label for="match3">Third Best Match</label>
+    <input type="text" id="match3" readonly>
+
+</section>
+   
+    <!-- Student Video -->
+        <section>
+            <h2>Interested in Hearing About Student Favorites in Oxford?</h2>
+
+            <p>
+                Watch this video where Miami students are directly interviewed about their 
+                dining options and experiences in Oxford! Hear what students have to say 
+                about some of their favorite places to eat, the variety of restaurants 
+                available, and what makes Oxford's food scene a popular part of the 
+                college experience.
+            </p>
+
+            <iframe 
+    width="560" 
+    height="315" 
+    src="https://www.youtube.com/embed/kqnMxKQbGSE?si=W3RDy-Yzx1RW6S9m" 
+    title="Video about Oxford, Ohio's food scene" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+    referrerpolicy="strict-origin-when-cross-origin" 
+    allowfullscreen>
+</iframe>
+        </section>
+
+    <h2>Already Know What You Want?</h2>   
+    <p>Select a category below to jump directly to the type of dining you're interested in.</p> 
+
+    <!--SPRINT #3 JS FEATURE: SCROLLSPY-->
+    <ul class="section table-of-contents">
+        <li><a href="#sitdown">Sit-Down Dining</a></li>
+        <li><a href="#cafe">Coffee, Cafés, and Breakfeast</a></li>
+        <li><a href="#casual">Casual Dining</a></li>
+        <li><a href="#international">International Food</a></li>
+        <li><a href="#dessert">Sweet Treats</a></li>
+      </ul>
+
+    <!-- Sit down -->
+    <section id="sitdown" class="scrollspy">
+    <h2>Sit-down and Special Occasion Dining</h2>
+    <h3>Paesano's Pasta House</h3>
+    <img class="restaurant-image" src="Images/Paesanos.jpg" alt="Paesano's Pasta House Image">
+    <p>
+        Paesano's is a cozy Italian restaurant located at 308
+        S Campus Ave in Oxford. The restaurant has been serving
+        Italian food in Oxford since 2004 and offers classic
+        Italian favorites, specialty pasta dishes, pizza, salads,
+        and other Italian-inspired meals. Many dishes are made to
+        order, and customers can create their own pasta dishes
+        by choosing their pasta, sauce, and meat or seafood.
+        Paesano's also offers gluten-free pasta, risotto, and
+        vegetable options.
+    </p>
+    <a href="https://paesanospastahouse.com/" target="_blank">
+        Visit Paesano's Pasta House's Website
+    </a>
+
+
+    <h3>Steinkeller</h3>
+    <img class="restaurant-image" src="Images/Steinkeller.jpg"  alt="Steinkeller Image">
+    <p>
+        Steinkeller is an authentic German Bier Hall and restaurant
+        located at 15 E High St in Oxford. The restaurant offers
+        traditional German dishes such as schnitzel and spätzle,
+        along with more than 22 different German beers. Steinkeller
+        also offers wine, weekend brunch, and weekly specials such
+        as steak, schnitzel, and prime rib. Its location in Oxford's
+        historic Stone Cellar gives the restaurant a unique Bavarian
+        atmosphere.
+    </p>
+    <a href="https://www.steinkellercircle.com/" target="_blank">
+        Visit Steinkeller's Website
+    </a>
+
+    <h3>The Pickle &amp; Pig</h3>
+    <img src="Images/PicklePig.jpg" class="restaurant-image" alt="The Pickle &amp; Pig Image">
+    <p>
+        The Pickle & Pig is a prohibition-style restaurant located inside
+        The Elms Hotel at 77 S Main St in Oxford. Inspired by the 1930s,
+        the restaurant combines vintage charm with handcrafted cocktails,
+        bourbon, and elevated dishes. Its menu includes smoked pork belly,
+        stuffed mushrooms, charcuterie boards, and other creative dishes.
+        The Pickle & Pig also offers private events, rehearsal dinners,
+        and other special occasions.
+    </p>
+    <a href="https://www.thepickleandpig.com/" target="_blank">
+        Visit The Pickle &amp; Pig's Website
+    </a>
+
+
+    <h3>Sorriso Osteria &amp; Bar</h3>
+    <img src="Images/Sorriso.jpg" class="restaurant-image" alt="Sorriso Osteria &amp; Bar Image">
+    <p>
+        Sorriso Osteria + Bar is an Italian-American restaurant located
+        at 26 W High St in the heart of Uptown Oxford. The restaurant serves
+        pizza, pasta, salads, sandwiches, and shareable plates in a relaxed,
+        low-light atmosphere. Its menu includes 16-inch pizzas and a variety
+        of pasta dishes, with options designed for sharing. Sorriso
+        describes itself as a place for dates, birthdays, celebrations,
+        and longer dinners with friends or family.
+    </p>
+    <a href="https://sorrisooxford.com/" target="_blank">
+        Visit Sorriso Osteria's Website
+    </a>
+</section>
+
+    <!-- Cafe -->
+    <section id="cafe" class="scrollspy">
+    <h2>Coffee, Cafés, and Breakfast</h2>
+    <h3>Kofenya</h3>
+    <img src="Images/Kofenya.jpg" class="restaurant-image" alt="Kofenya Image">
+    <p>
+        Kofenya is a local coffee shop located at 38 W High St in
+        Oxford. It offers coffee, espresso drinks, teas, matcha,
+        pastries, gourmet toast, and breakfast wraps. With its cozy
+        and welcoming atmosphere, Kofenya is a popular place to study,
+        meet friends, or enjoy a drink. Kofenya also has its own
+        roasting company, Firefly Roasting, which makes it a unique
+        part of Oxford's local coffee scene.
+    </p>
+    <p>
+        <a href="https://www.kofenyacoffee.com/" target="_blank">
+            Visit Kofenya Coffee's Website
+        </a>
+
+    <h3>Bagel &amp; Deli</h3>
+    <img src="Images/Bagel.jpg" class="restaurant-image" alt="Bagel &amp; Deli Image">
+    <p>
+        Bagel &amp; Deli is a casual bagel shop and deli located at
+        119 E High St in Oxford. The restaurant is known for its
+        steamed bagel sandwiches and offers more than 90 specialty
+        sandwich combinations, including meat, vegetarian, and
+        breakfast options. Located less than half a block from Miami
+        University, Bagel &amp; Deli has a casual and lively atmosphere.
+        It has been part of Oxford's food scene since 1975 and is a
+        convenient option for breakfast, lunch, or a quick casual meal.
+    </p>
+    
+   <p>
+    Watch this video to see why Bagel &amp; Deli is a must-stop when
+    visiting Oxford!
+</p>
+
+<iframe 
+    width="560" 
+    height="315" 
+    src="https://www.youtube.com/embed/tmkYVus8hD0?si=KmMFcB4W9Z7x9sCr"
+    title="Bagel &amp; Deli in Oxford, Ohio"
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+    referrerpolicy="strict-origin-when-cross-origin" 
+    allowfullscreen>
+</iframe>
+    
+    
+    <p>
+        <a href="https://www.bagelanddeli.com/" target="_blank">
+            Visit Bagel &amp; Deli's Website
+        </a>
+
+    <h3>Patterson's Café</h3>
+    <img src="Images/Pattersons.jpg" class="restaurant-image" alt="Patterson's Café Image">
+    <p>
+        Patterson's Café is an American breakfast and lunch restaurant
+        located at 103 W Spring St in Oxford. The restaurant serves
+        breakfast all day, including pancakes, French toast, omelets,
+        eggs Benedict, and breakfast bowls, along with burgers,
+        sandwiches, coffee, and other drinks. Its comfortable
+        sit-down atmosphere makes it a place for college students,
+        families, university staff, locals, and visitors to enjoy a
+        meal. Patterson's also offers gluten-free and vegetarian
+        options.
+    </p>
+    <p>
+        <a href="https://pattersonscafe.com/" target="_blank">
+            Visit Patterson Cafe's Website
+        </a>
+
+    <h3>TOUS les JOURS Bakery Cafe</h3>
+    <img src="Images/TLJ.jpg" class="restaurant-image" alt="TOUS les JOURS Bakery Cafe Image">
+    <p>
+        TOUS les JOURS is a French-Asian bakery and café located at
+        5 W High St in Oxford. It offers freshly baked breads, cakes,
+        pastries, donuts, macarons, sandwiches, coffee, espresso
+        drinks, teas, matcha, and blended beverages. The modern and
+        welcoming bakery has indoor and outdoor seating, making it a
+        good place to enjoy coffee and pastries, meet with friends,
+        or stop in for a quick visit. Its combination of French and
+        Asian-inspired baking makes it a unique option in Oxford.
+    </p>
+    <a href="https://tljus.com/" target="_blank">
+        Visit TOUS les JOURS's Website
+    </a>
+    </section>
+
+    <!-- Casual -->
+     <section id="casual" class="scrollspy">
+    <h2>Casual Dining</h2>
+    <h3>Brick Street Bar</h3>
+    <img src="Images/Brick.jpg" class="restaurant-image" alt="Brick Street Bar Image">
+    <p>
+        Brick Street Bar is a bar and entertainment venue located
+        at 36 E High St in Oxford. The restaurant and bar offers food,
+        drinks, and a variety of entertainment throughout the week.
+        Brick Street hosts events such as karaoke, themed music nights,
+        and other activities. Its lively atmosphere makes it a casual
+        place to spend time with friends and enjoy entertainment in Uptown
+        Oxford.
+    </p>
+    <a href="https://brickstreetbar.com/about/" target="_blank">
+        Visit Brick Street Bar's Website
+    </a>
+
+
+    <h3>Skipper's Pub &amp; Top Deck</h3>
+    <img src="Images/Skippers.jpg" class="restaurant-image" alt="Skipper's Pub &amp; Top Deck Image">
+    <p>
+        Skipper's Pub &amp; Top Deck is a casual pub and restaurant located
+        at 121 E High St in Oxford. The restaurant has been part of Oxford's
+        food scene since 1984 and offers burgers, wings, gyros, salads,
+        sandwiches, Reubens, and other pub favorites. Skipper's also serves
+        a variety of beers and cocktails and offers weekly food and drink
+        specials. The restaurant also provides catering for parties, graduations,
+        and other events.
+    </p>
+    <a href="https://www.skipperstopdeck.com/" target="_blank">
+        Visit Skippers Pub's Website
+    </a>
+
+
+    <h3>Mac &amp; Joe's</h3>
+    <img src="Images/Mac.jpg" class="restaurant-image" alt="Mac &amp; Joe's Image">
+    <p>
+        Mac &amp; Joe's is a restaurant, saloon, and sports bar located at 21 E High
+        St in Uptown Oxford. The restaurant has been serving the Oxford community
+        since 1946 and offers food, drinks, and entertainment. Mac &amp; Joe's features
+        multiple TVs for watching sports and offers lunch and dinner specials
+        throughout the week. The casual atmosphere makes it a popular place to
+        meet with friends and enjoy a meal or watch a game.
+    </p>
+    <a href="https://www.macandjoes.com/" target="_blank">
+        Visit Mac &amp; Joe's Website
+    </a>
+
+
+    <h3>Gaslight Brewhouse</h3>
+    <img src="Images/Gaslight.jpg" class="restaurant-image" alt="Gaslight Brewhouse Image">
+    <p>
+        Gaslight Brewhouse is a craft kitchen and brew pub located at 325 S College Ave
+        in Oxford. The restaurant offers a variety of food and drinks in a casual and
+        welcoming atmosphere. Its menu includes items such as burgers and pizza, along
+        with seasonal food and drink options. Gaslight Brewhouse also provides catering
+        for special events, luncheons, and dinners.
+    </p>
+    <a href="https://www.gaslightbrewhouse.com/" target="_blank">
+        Visit Gaslight Brewhouse's Website
+    </a>
+    </section>
+
+    <!-- International -->
+     <section id="international" class="scrollspy">
+    <h2>International Food</h2>
+    <h3>Phan Shin</h3>
+    <img src="Images/PhanShin.jpg" class="restaurant-image" alt="Phan Shin Image">
+    <p>
+        Phan Shin is a Chinese and Thai restaurant located at 104 W High St in Oxford.
+        The restaurant has been part of the Oxford community since 1985 and offers both
+        Americanized and authentic Chinese dishes made with fresh ingredients and
+        traditional recipes. Phan Shin provides dine-in, carryout, and delivery options,
+        along with lunch specials. Its menu offers a variety of Chinese and Thai dishes
+        for different tastes.
+    </p>
+    <a href="https://www.phanshin.com/" target="_blank">
+        Visit Phan Shin's Website
+    </a>
+
+
+    <h3>Krishna</h3>
+    <img src="Images/Krishna.jpg" class="restaurant-image" alt="Krishna Image">
+    <p>
+        Krishna is an Indian restaurant located at 28 High St in Oxford. Established
+        in 2010, the restaurant offers a variety of Indian dishes, including curries,
+        vegetable dishes, and options for both vegetarians and meat-eaters. Krishna
+        provides dine-in, takeout, and catering services. Customers can also order
+        online and earn points through the restaurant's rewards app.
+    </p>
+    <a href="https://oxfordkrishna.com/" target="_blank">
+        Visit Krishna's Website
+    </a>
+
+
+    <h3>Cocina Latina</h3>
+    <img src="Images/Cocina.jpg" class="restaurant-image" alt="Cocina Latina Image">
+    <p>
+        Cocina Latina is a Nuevo Latino restaurant located at 24 E Park Pl in Oxford.
+        The restaurant offers Latin-inspired dishes such as quesabirria, quesadillas,
+        and guacamole bowls. Customers can order online and choose between pickup and
+        delivery. Its location in Uptown Oxford makes it a convenient option for enjoying
+        Latin-inspired food in the community.
+    </p>
+    <a href="https://cocinalatinaoxfordoh.com/" target="_blank">
+        Visit Cocina Latina's Website
+    </a>
+
+
+
+    <h3>Saigon Ơi</h3>
+    <img src="Images/SaigonOi.jpg" class="restaurant-image" alt=">Saigon Ơi Image">
+    <p>
+        Saigon Ơi is a Vietnamese restaurant located at 15 S Beech St in Oxford. The
+        restaurant focuses on Vietnamese and Southeast Asian cuisine inspired by the
+        food and culture of Saigon. Its menu includes traditional Vietnamese dishes
+        such as pho and other flavorful meals. Saigon Ơi provides a welcoming atmosphere
+        where customers can enjoy Vietnamese food in Oxford.
+    </p>
+    <a href="https://www.saigonoioxford.com/" target="_blank">
+        Visit Saigon Ơi's Website
+    </a>
+    </section>
+
+    <!-- Dessert -->
+     <section id="dessert" class="scrollspy">
+    <h2>Dessert and Sweet Treats</h2>
+    <h3>Spring Street Treats</h3>
+    <img src="Images/SST.jpg" class="restaurant-image" alt="Spring Sweet Treats Image">
+    <p>
+        Spring Street Treats is a family-owned soft-serve ice cream and snack shop
+        located at 321 W Spring St in Oxford. The shop offers soft-serve ice cream,
+        smoothies, shaved ice, and other sweet treats, along with foods such as hot
+        dogs, pulled pork sandwiches, pretzels, and funnel cakes. Spring Street Treats
+        also has outdoor seating, games, and a drive-thru for convenient takeout.
+    </p>
+    <a href="https://www.springstreettreats.com/" target="_blank">
+        Visit Spring Street Treats's Website
+    </a>
+
+    <h3>Graeter's Ice Cream</h3>
+    <img src="Images/Graeters.jpg" class="restaurant-image" alt="Graeter's Ice Cream Image">
+    <p>
+        Graeter's Ice Cream is an ice cream shop located at 29 W High St in Uptown
+        Oxford. The shop offers a variety of Graeter's ice cream flavors and other
+        sweet treats. Its location in the center of Oxford makes it a convenient place
+        to stop for dessert while exploring Uptown. Customers can order in the store or
+        through Graeter's online ordering options.
+    </p>
+    <a href="https://www.graeters.com/pages/retail-stores/oxford?srsltid=AU7gw4WoWaH5dr7GxXtMW8AZsUewi4ti2Fy_mXFvsol-yGsz8XDPzSdb" target="_blank">
+        Visit Graeter's Ice Cream's Website
+    </a>
+
+
+    <h3>Insomnia Cookies</h3>
+    <img src="Images/Insomnia.jpg" class="restaurant-image"  alt="Insomnia Cookies Image">
+    <p>
+        Insomnia Cookies is a bakery known for its warm cookies and late-night delivery.
+        The bakery offers a variety of cookies along with brownies, cookie cakes, ice cream,
+        and milk. Customers can order cookies for delivery or pickup, making it a convenient
+        option for a late-night dessert or sweet treat. Its location in a college community
+        also makes it a popular option for students.
+    </p>
+    <a href="https://insomniacookies.com/?utm_source=google&utm_medium=sem&utm_campaign=GS-Ecomm-EVG-Brand-Plus-PM&matchtype=p&keyword=insomnia%20cookies%20order&cid=20865991634&agid=155386049006&device=c&creative=684614445300&gad_source=1&gad_campaignid=20865991634&gbraid=0AAAAAC80X4ojow8KzwrJqY_bdQurMebvB&gclid=CjwKCAjwiL7VBhA-EiwAhZi9ELbHG2P3rfipz79WQ62FMC7nY7Sh7H7eUDu45hTDz4SKikFHpsrgaRoCL_gQAvD_BwE" target="_blank">
+        Visit Insomnia Cookies's Website
+    </a>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Oxford Food Guide</p>
+    </footer>
+
+
+<!--  Materialize javascript here -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+ 
+    <!-- Sprint #3: ScrollSpy initialization -->
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        var elems = document.querySelectorAll('.scrollspy');
+        var instances = M.ScrollSpy.init(elems);
+    });
+</script>
+
+<script src="recommendations.js"></script>
+
+</body>
+
+
+
+
+</html>

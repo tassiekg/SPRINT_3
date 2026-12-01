@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Oxford Restaurants</title>
+        <!-- Link Materialize css here -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+<body>
+    
+    <!-- add Materialize navbar here -->
+    <nav>
+      <div class="nav-wrapper">
+        <a href="index.html" class="brand-logo">Oxford Food Guide</a>
+        <ul class="right hide-on-med-and-down">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="information.html">Information</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <h1>About Us</h1>
+
+    <h2>Who We Are</h2>
+
+    <p>
+        We are a team of Miami University students enrolled in IMS 222 interested 
+        in exploring the restaurant scene in Oxford, Ohio. Our website was created 
+        to provide information about local restaurants and help students, 
+        residents, and visitors discover dining options throughout the
+        Oxford community.
+    </p>
+    
+    
+    <!--SPRINT #3 JS FEATURE: MODAL-->
+    <!-- Modal Trigger -->
+  <a class="waves-effect waves-light btn modal-trigger" href="#modal1">Why we created this guide</a>
+
+  <!-- Modal Structure -->
+  <div id="modal1" class="modal">
+    <div class="modal-content">
+      <h4>Our Mission</h4>
+      <p>We created the Oxford Food Guide to help Miami University students, visitors, and local residents discover restaurants that fit their preferences, budgets, and lifestyles. Our goal is to make exploring Oxford's food scene easier and more enjoyable.</p>
+    </div>
+    <div class="modal-footer">
+      <a href="#!" class="modal-close waves-effect waves-green btn-flat">Close</a>
+    </div>
+  </div>
+   
+    <h2>Our Purpose</h2>
+
+    <p>
+        Oxford has a wide variety of restaurants that offer different types
+        of food, dining experiences, and atmospheres. Our goal is to highlight
+        the variety of restaurants available in Oxford and make it easier for
+        people to learn about the local dining scene.
+    </p>
+    
+    <!--Materialize card component-->
+    <div class="row">
+    <div class="col s12 m6">
+      <div class="card " style="background-color: #fff8f2; border: 2px solid #a6192e;">
+        <div class="card-content" style="color: #333;">
+          <span class="card-title" style="color: #a6192e;">About Oxford Food Guide</span>
+          <p>Looking for somewhere new to eat? Browse our restaurant guide to discover local favorites, coffee shops, casual dining, and more.</p>
+        </div>
+        <div class="card-action">
+          <a href="information.html">Explore Restaurants</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <h2>Meet Our Team</h2>
+
+    <h3>Kaitlyn</h3>
+    <img class="team-photo" src="Images/Kaitlyn.png" alt="Photo of Kaitlyn">
+    <p>
+        Kaitlyn is a sophomore ETBD major and contributes to the research
+        and development of our website and did the about us and contact us 
+        page. In her free time In her free time, she enjoys running and 
+        playing pickleball. Her favorite place to eat in 
+        Oxford is TOUS les JOURS Café.
+    </p>
+    
+    <p>
+    Email Kaitlyn at:
+    <a href="mailto:tassiekg@miamioh.edu">tassiekg@miamioh.edu</a>
+    </p>
+    
+    <h3>Casey</h3>
+    <img class="team-photo" src="Images/Casey.png" alt="Photo of Casey">
+    <p>
+        Casey is a freshman Sports Communication and Media major contributed to the research and 
+        development of our website and did the FAQ section. In his free
+        time he enjoys watching sports and singing. His favorite place to eat in Oxford is Bagel &amp; Deli.
+    </p>
+
+    <p>
+    Email Casey at:
+    <a href="mailto:boyercm2@miamioh.edu">tboyercm2@miamioh.edu</a>
+    </p>
+    
+
+    <h3>Myron</h3>
+    <img class="team-photo" src="Images/Myron.png" alt="Photo of Myron">
+       <p>
+        Myron is a senior Sports Communication and Media major who contributed to the research and 
+        development of the website and did the homepage portion. In his free
+        time he enjoys playing sports and listening to music. His favorite place to eat in Oxford is 
+        Paesano's Pasta House.
+    </p>
+    
+    <p>
+    Email Myron at:
+    <a href="mailto:barkerm8@miamioh.edu">barkerm8@miamioh.edu</a>
+    </p>
+    
+    <!-- Footer -->
+<footer>
+    <p>&copy; 2026 Oxford Food Guide</p>
+</footer>
+
+<!--  Materialize javascript here -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"> </script>
+    
+<!-- Sprint #3: Modal inititalization -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+    var elems = document.querySelectorAll('.modal');
+    var instances = M.Modal.init(elems);
+  });
+    </script>
+   
+
+
+
+</body>
+
+</html>
+
+
